@@ -1,0 +1,8 @@
+....                                                                     [100%]
+=================================== PASSES ====================================
+=========================== short test summary info ===========================
+PASSED lab/tests/student/test_bonus.py::test_confidence_threshold_changes_persistence
+PASSED lab/tests/student/test_bonus.py::test_decay_counts_user_turns_and_persists_after_restart
+PASSED lab/tests/student/test_bonus.py::test_live_routes_both_agents_and_compares_offline
+PASSED lab/tests/student/test_bonus.py::test_provider_failure_does_not_commit_advanced_turn
+4 passed in 0.49s
